@@ -29,7 +29,7 @@ Missing or incompatible game assets stop the controlled test or skip the affecte
 
 Install the release through the DRH Launcher, enable Benchmark and restart the game. Keep API enabled. The default compact display appears near the top center. Move it away from native HUD elements if needed. MODS settings: Full Benchmark and the three Show switches; recording controls belong to the full panel. No extra keyboard bindings are installed.
 
-The mod declares API 1.5.0 and uses native DRH 18 to 21 contracts through `extends`. New game versions can require adapter updates. Gameplay recordings and a complete controlled run have been exercised by the author on DRH 18 and 19. The controlled protocol completed in 57.5 seconds at a 1920 x 1080 viewport. These observations are not a guarantee for every platform, driver or enabled-mod combination.
+The mod declares API 1.5.0 and uses native DRH 18 to 22 contracts through `extends`. New game versions can require adapter updates. Gameplay recordings and a complete controlled run have been exercised by the author on DRH 18 and 19. The controlled protocol completed in 57.5 seconds at a 1920 x 1080 viewport. These observations are not a guarantee for every platform, driver or enabled-mod combination.
 
 ## Results and files
 
@@ -101,6 +101,10 @@ Mod code is GPL-3.0; see LICENSE. Lucide outlines use the ISC license in `Resour
 - [Mod development and publishing rules](https://github.com/Tutez64/Dungeon-Rampage-Haxe/blob/master/docs/making-a-mod.md)
 
 Run `python tests/run.py --haxe PATH_TO_HAXE` for offline regression fixtures. These use doubles and do not establish native compilation or GPU performance. The official release workflow packs the mod and matching launcher JSON. Source and release audits check UTF-8 text, decoded JSON, file contents and package checksums.
+
+## Changes in 0.1.32
+
+- Works on DRH 22.
 
 ## Changes in 0.1.31
 

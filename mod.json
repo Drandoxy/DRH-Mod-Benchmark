@@ -2,10 +2,10 @@
   "id": "benchmark",
   "name": "Benchmark",
   "description": "Live FPS and ping, optional CPU, GPU VRAM and RAM readings, optional gameplay recording and controlled animation tests.",
-  "version": "0.1.31",
+  "version": "0.1.32",
   "author": "Drandox",
   "api": "1.5.0",
-  "drh": "18-21",
+  "drh": "18-22",
   "entry": "Main",
   "uses": [
     "extends"
